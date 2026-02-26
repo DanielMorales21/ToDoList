@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Todo List MVP</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <main class="todo-wrapper">
@@ -26,28 +26,17 @@
             </div>
 
             <ul id="todo-list" class="todo-list">
-                <li class="todo-item">
-                    <label class="todo-content">
-                        <input type="checkbox" class="todo-checkbox">
-                        <span class="todo-text">hacer tarea</span>
-                    </label>
-                    <button class="delete-btn" aria-label="Eliminar">X</button>
-                </li>
-
-                <li class="todo-item">
-                    <label class="todo-content">
-                        <input type="checkbox" class="todo-checkbox">
-                        <span class="todo-text">hacer js</span>
-                    </label>
-                    <button class="delete-btn" aria-label="Eliminar">X</button>
-                </li>
+                
             </ul>
 
             <footer class="list-footer">
-                <span id="todo-count" class="todo-count">2 items remaining</span>
+                <span id="todo-count" class="todo-count">0 items remaining</span>
                 
                 <div class="filters-container">
-                    </div>
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="active">Active</button>
+                    <button class="filter-btn" data-filter="completed">Completed</button>
+                </div>
             </footer>
 
         </section>

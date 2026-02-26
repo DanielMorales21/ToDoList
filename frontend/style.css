@@ -1,0 +1,156 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4fbfb; 
+    color: #222222; 
+    padding: 20px;
+    
+    
+    background-image: radial-gradient(#b0d4d6 2px, transparent 2px);
+    background-size: 20px 20px;
+    
+    display: flex;
+    justify-content: center;
+}
+
+.todo-wrapper {
+    width: 100%;
+    max-width: 600px; 
+    margin-top: 10px;
+}
+
+.app-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.logo-img {
+    max-width: 250px;
+    height: auto;
+}
+
+
+.input-section {
+    display: flex;
+    background-color: #ffffff;
+    border: 2px solid #222222;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    overflow: hidden;
+    box-shadow: 4px 4px 0px #222222;
+}
+
+#new-todo {
+    flex-grow: 1;
+    padding: 15px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+#add-btn {
+    background-color: #fbdce6; 
+    border: none;
+    border-left: 2px solid #222222;
+    padding: 0 25px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+.main-container {
+    background-color: #ffffff;
+    border: 2px solid #222222;
+    border-radius: 12px;
+    box-shadow: 6px 6px 0px #222222;
+    overflow: hidden;
+}
+
+.list-header {
+    display: flex;
+    border-bottom: 2px solid #222222;
+}
+
+.mark-all-btn {
+    background-color: #a8e6cf; 
+    border: none;
+    border-right: 2px solid #222222;
+    padding: 12px 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.motivational-text {
+    padding: 12px;
+    font-weight: bold;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+
+.todo-list {
+    list-style: none;
+    padding: 20px;
+    min-height: 200px;
+}
+
+
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fdf5e6; 
+    border: 2px solid #222222;
+    border-radius: 10px;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    box-shadow: 3px 3px 0px #222222;
+}
+
+.todo-content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+}
+
+.todo-checkbox {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.todo-text {
+    font-size: 16px;
+}
+
+.delete-btn {
+    background-color: transparent;
+    border: 2px solid #222222;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.list-footer {
+    padding: 15px 20px;
+    border-top: 2px solid #222222;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+
+@media (min-width: 768px) {
+    body {
+        padding: 50px;
+    }
+}
